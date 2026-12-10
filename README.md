@@ -131,7 +131,7 @@ Editor lookup scanned a slow WSL <code>PATH</code> on the event loop and froze t
 </details>
 
 <details>
-<summary><b>🛠️ Developer tools · orca, thinkrail, nanocoder, next.js, AFFiNE, moby, claude-buddy, Crow</b></summary>
+<summary><b>🛠️ Developer tools · orca, thinkrail, nanocoder, next.js, AFFiNE, moby, compiler-explorer, claude-buddy, Crow</b></summary>
 <br/>
 
 | Project | What I fixed | PR |
@@ -157,6 +157,8 @@ Editor lookup scanned a slow WSL <code>PATH</code> on the event loop and froze t
 | [**toeverything/AFFiNE**](https://github.com/toeverything/AFFiNE) <br/> ![stars](https://img.shields.io/github/stars/toeverything/AFFiNE?style=flat-square&label=%E2%98%85) <br/> `TypeScript` `Lit` `i18n` | **Edgeless:** a middle-click pan cleared the selection, because it was restored before the tool switch. It now restores after. | [![#15946](https://img.shields.io/github/pulls/detail/state/toeverything/AFFiNE/15946?label=%2315946&style=flat-square)](https://github.com/toeverything/AFFiNE/pull/15946) |
 |  | **i18n:** the Persian calendar week-day labels started on Saturday and skipped Thursday. Every column showed the wrong day. | [![#15948](https://img.shields.io/github/pulls/detail/state/toeverything/AFFiNE/15948?label=%2315948&style=flat-square)](https://github.com/toeverything/AFFiNE/pull/15948) |
 |  | **Import:** the mind map importer now accepts `.xmind` files, both XMind 2020+ and XMind 8. | [![#15945](https://img.shields.io/github/pulls/detail/state/toeverything/AFFiNE/15945?label=%2315945&style=flat-square)](https://github.com/toeverything/AFFiNE/pull/15945) |
+| [**compiler-explorer/compiler-explorer**](https://github.com/compiler-explorer/compiler-explorer) <br/> ![stars](https://img.shields.io/github/stars/compiler-explorer/compiler-explorer?style=flat-square&label=%E2%98%85) <br/> `TypeScript` `Koka` `C` | **Language:** adds Koka 3.2.9 with an assembly view and execution. The assembly comes from gcc's saved temps, with debug line info dropped. | [![#10033](https://img.shields.io/github/pulls/detail/state/compiler-explorer/compiler-explorer/10033?label=%2310033&style=flat-square)](https://github.com/compiler-explorer/compiler-explorer/pull/10033) |
+|  | **Infra:** the install recipe for Koka 3.2.9, companion to the language PR. | [![#2796](https://img.shields.io/github/pulls/detail/state/compiler-explorer/infra/2796?label=%232796&style=flat-square)](https://github.com/compiler-explorer/infra/pull/2796) |
 | [**handsome-rich/claude-buddy**](https://github.com/handsome-rich/claude-buddy) <br/> `JavaScript` `Electron` `PowerShell` | 10 PRs for a Claude Code desktop companion. A floating pet with status badges, tool-permission allow/deny, Windows autostart and a packaged-exe fix. | [#3–#13](https://github.com/handsome-rich/claude-buddy/pulls?q=is%3Apr+author%3AMahdi-Hasan) |
 | [**Pienteger/Crow**](https://github.com/Pienteger/Crow) <br/> `C#` `.NET` `PowerShell` | 4 PRs for a build-cleanup CLI. `--ig` now protects removal targets, paths with spaces work, test teardown no longer fails, and a one-line installer. | [✅ #2–#5 merged](https://github.com/Pienteger/Crow/pulls?q=is%3Apr+author%3AMahdi-Hasan) |
 
