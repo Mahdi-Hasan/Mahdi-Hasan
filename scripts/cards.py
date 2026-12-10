@@ -30,13 +30,13 @@ MERGED, OPEN = "#A371F7", "#3FB950"
 # Hero content that does not come from GitHub
 CHIPS = [("microsoft", "Microsoft"), ("JetBrains", "JetBrains"), ("vercel", "Vercel"),
          ("openclaw", "OpenClaw"), ("pydantic", "Pydantic"), ("Project-MONAI", "MONAI")]
-TICKER = [("merged", "microsoft/agent-framework#9969"), ("merged", "HKUDS/DeepTutor#2454"),
-          ("merged", "openclaw/openclaw#196631"), ("merged", "ivmartel/dwv#2370"),
-          ("open", "pydantic/pydantic-ai#12590"), ("merged", "Nano-Collective/nanocoder#1961"),
-          ("open", "Project-MONAI/MONAI#9251")]
+TICKER = [("merged", "microsoft/agent-framework#9969"), ("merged", "toeverything/AFFiNE#15946"),
+          ("merged", "openclaw/openclaw#196631"), ("merged", "Nano-Collective/nanocoder#2753"),
+          ("merged", "ivmartel/dwv#2370"), ("open", "moby/moby#54418"),
+          ("open", "compiler-explorer/compiler-explorer#10033")]
 FEATURED = [("microsoft/agent-framework", 9969, "Skip Gemini settings when a client is injected"),
             ("openclaw/openclaw", 196631, "Roll byte sizes over to the next unit"),
-            ("HKUDS/DeepTutor", 2375, "Read lesson JSON from reasoning-model replies"),
+            ("toeverything/AFFiNE", 15946, "Keep the edgeless selection after a middle-click pan"),
             ("ivmartel/dwv", 2370, "Decode Korean ISO 2022 IR 149 DICOM strings")]
 
 # Lucide icon paths (24x24, stroke-based)

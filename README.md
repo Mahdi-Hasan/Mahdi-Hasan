@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="Mehedi Hasan · Full-Stack Software &amp; Product Engineer · Senior Software Engineer @ CloudApper AI · 5+ years · 86 open-source PRs, 40 merged, 25 projects"/>
+<img src="assets/hero.svg" width="100%" alt="Mehedi Hasan · Full-Stack Software &amp; Product Engineer · Senior Software Engineer @ CloudApper AI · 5+ years · 92 open-source PRs, 43 merged, 28 projects"/>
 
-<img src="assets/terminal.svg" width="100%" alt="Merged PRs to microsoft/agent-framework, HKUDS/DeepTutor and ivmartel/dwv"/>
+<img src="assets/terminal.svg" width="100%" alt="Merged PRs to microsoft/agent-framework, openclaw/openclaw, ivmartel/dwv and toeverything/AFFiNE"/>
 
 <div align="center">
 
@@ -59,9 +59,9 @@ Editor lookup scanned a slow WSL <code>PATH</code> on the event loop and froze t
 <img src="https://github.com/Nano-Collective.png?size=64" width="22" height="22" align="absmiddle" alt="Nano-Collective"/>&nbsp;<b><a href="https://github.com/Nano-Collective/nanocoder">nanocoder</a></b>&nbsp;<img src="https://img.shields.io/github/stars/Nano-Collective/nanocoder?style=flat-square&label=%E2%98%85&color=4F46E5" align="absmiddle" alt="stars"/><br/>
 <sub>Open coding agent · TypeScript</sub>
 <br/><br/>
-2 merged fixes: MCP tool results kept only the first content block, and <code>string_replace</code> missed matches in CRLF files. Also an XSS fix in the VS Code webview.
+5 merged PRs. MCP tool results kept only the first content block. The edit and write tools lost CRLF line endings. ACP docs now cover JetBrains, Neovim and Emacs.
 <br/><br/>
-<a href="https://github.com/Nano-Collective/nanocoder/pull/1960"><img src="https://img.shields.io/github/pulls/detail/state/Nano-Collective/nanocoder/1960?label=%231960&style=flat-square" alt="#1960"/></a> <a href="https://github.com/Nano-Collective/nanocoder/pull/1961"><img src="https://img.shields.io/github/pulls/detail/state/Nano-Collective/nanocoder/1961?label=%231961&style=flat-square" alt="#1961"/></a> <a href="https://github.com/Nano-Collective/nanocoder/pull/1927"><img src="https://img.shields.io/github/pulls/detail/state/Nano-Collective/nanocoder/1927?label=%231927&style=flat-square" alt="#1927"/></a>
+<a href="https://github.com/Nano-Collective/nanocoder/pull/1960"><img src="https://img.shields.io/github/pulls/detail/state/Nano-Collective/nanocoder/1960?label=%231960&style=flat-square" alt="#1960"/></a> <a href="https://github.com/Nano-Collective/nanocoder/pull/1961"><img src="https://img.shields.io/github/pulls/detail/state/Nano-Collective/nanocoder/1961?label=%231961&style=flat-square" alt="#1961"/></a> <a href="https://github.com/Nano-Collective/nanocoder/pull/1992"><img src="https://img.shields.io/github/pulls/detail/state/Nano-Collective/nanocoder/1992?label=%231992&style=flat-square" alt="#1992"/></a> <a href="https://github.com/Nano-Collective/nanocoder/pull/2007"><img src="https://img.shields.io/github/pulls/detail/state/Nano-Collective/nanocoder/2007?label=%232007&style=flat-square" alt="#2007"/></a> <a href="https://github.com/Nano-Collective/nanocoder/pull/2753"><img src="https://img.shields.io/github/pulls/detail/state/Nano-Collective/nanocoder/2753?label=%232753&style=flat-square" alt="#2753"/></a>
 </td>
 <td width="33%" valign="top">
 <img src="https://github.com/HKUDS.png?size=64" width="22" height="22" align="absmiddle" alt="HKUDS"/>&nbsp;<b><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a></b>&nbsp;<img src="https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat-square&label=%E2%98%85&color=4F46E5" align="absmiddle" alt="stars"/><br/>
@@ -70,6 +70,32 @@ Editor lookup scanned a slow WSL <code>PATH</code> on the event loop and froze t
 3 merged LLM fixes. Reasoning-model replies broke lesson JSON. Strict gateways rejected replayed items. Long Claude Code prompts failed on Windows.
 <br/><br/>
 <a href="https://github.com/HKUDS/DeepTutor/pull/2375"><img src="https://img.shields.io/github/pulls/detail/state/HKUDS/DeepTutor/2375?label=%232375&style=flat-square" alt="#2375"/></a> <a href="https://github.com/HKUDS/DeepTutor/pull/2454"><img src="https://img.shields.io/github/pulls/detail/state/HKUDS/DeepTutor/2454?label=%232454&style=flat-square" alt="#2454"/></a> <a href="https://github.com/HKUDS/DeepTutor/pull/2456"><img src="https://img.shields.io/github/pulls/detail/state/HKUDS/DeepTutor/2456?label=%232456&style=flat-square" alt="#2456"/></a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<img src="https://github.com/toeverything.png?size=64" width="22" height="22" align="absmiddle" alt="toeverything"/>&nbsp;<b><a href="https://github.com/toeverything/AFFiNE">AFFiNE</a></b>&nbsp;<img src="https://img.shields.io/github/stars/toeverything/AFFiNE?style=flat-square&label=%E2%98%85&color=4F46E5" align="absmiddle" alt="stars"/><br/>
+<sub>Open knowledge base · TypeScript</sub>
+<br/><br/>
+2 merged fixes. A middle-click pan cleared the edgeless selection. Persian calendar week days carried the wrong labels. An XMind import is open.
+<br/><br/>
+<a href="https://github.com/toeverything/AFFiNE/pull/15946"><img src="https://img.shields.io/github/pulls/detail/state/toeverything/AFFiNE/15946?label=%2315946&style=flat-square" alt="#15946"/></a> <a href="https://github.com/toeverything/AFFiNE/pull/15948"><img src="https://img.shields.io/github/pulls/detail/state/toeverything/AFFiNE/15948?label=%2315948&style=flat-square" alt="#15948"/></a> <a href="https://github.com/toeverything/AFFiNE/pull/15945"><img src="https://img.shields.io/github/pulls/detail/state/toeverything/AFFiNE/15945?label=%2315945&style=flat-square" alt="#15945"/></a>
+</td>
+<td width="33%" valign="top">
+<img src="https://github.com/moby.png?size=64" width="22" height="22" align="absmiddle" alt="moby"/>&nbsp;<b><a href="https://github.com/moby/moby">moby</a></b>&nbsp;<img src="https://img.shields.io/github/stars/moby/moby?style=flat-square&label=%E2%98%85&color=4F46E5" align="absmiddle" alt="stars"/><br/>
+<sub>Container engine · Go</sub>
+<br/><br/>
+On Windows, <code>GetLayerFolders</code> panicked on an empty mount list and mishandled <code>cimfs</code> mounts. The fix is open.
+<br/><br/>
+<a href="https://github.com/moby/moby/pull/54418"><img src="https://img.shields.io/github/pulls/detail/state/moby/moby/54418?label=%2354418&style=flat-square" alt="#54418"/></a>
+</td>
+<td width="33%" valign="top">
+<img src="https://github.com/compiler-explorer.png?size=64" width="22" height="22" align="absmiddle" alt="compiler-explorer"/>&nbsp;<b><a href="https://github.com/compiler-explorer/compiler-explorer">compiler-explorer</a></b>&nbsp;<img src="https://img.shields.io/github/stars/compiler-explorer/compiler-explorer?style=flat-square&label=%E2%98%85&color=4F46E5" align="absmiddle" alt="stars"/><br/>
+<sub>Compiler explorer · TypeScript</sub>
+<br/><br/>
+Adds Koka 3.2.9 with an assembly view and execution, plus its install recipe. Both PRs are open.
+<br/><br/>
+<a href="https://github.com/compiler-explorer/compiler-explorer/pull/10033"><img src="https://img.shields.io/github/pulls/detail/state/compiler-explorer/compiler-explorer/10033?label=%2310033&style=flat-square" alt="#10033"/></a> <a href="https://github.com/compiler-explorer/infra/pull/2796"><img src="https://img.shields.io/github/pulls/detail/state/compiler-explorer/infra/2796?label=%232796&style=flat-square" alt="#2796"/></a>
 </td>
 </tr>
 </table>
@@ -198,7 +224,7 @@ I'm a **full-stack software & product engineer**. I start from the business prob
 
 - 🎯 **How I work:** find where the workflow hurts, pick the simplest tech, measure the result.
 - 🏗️ **Full stack:** 5+ years of **C# / .NET** and **Python**, with **React**, **Angular** and **Vue** front ends.
-- 🌍 **Open source:** 86 PRs, including Microsoft, JetBrains, Vercel and healthcare AI (MONAI, OHIF, OpenEMR, dwv, PyHealth).
+- 🌍 **Open source:** 92 PRs, including Microsoft, JetBrains, Vercel and healthcare AI (MONAI, OHIF, OpenEMR, dwv, PyHealth).
 - 🧭 **Product:** certified **AI-native Product Manager** (Pendo). I work AI-native with **Claude Code**.
 - 🎓 **Teaching:** mentor for the World Bank-backed **Edge Program**. Also lead small teams and mentor juniors.
 
