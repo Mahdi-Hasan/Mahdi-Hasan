@@ -33,7 +33,7 @@ CHIPS = [("microsoft", "Microsoft"), ("JetBrains", "JetBrains"), ("vercel", "Ver
 TICKER = [("merged", "microsoft/agent-framework#9969"), ("merged", "toeverything/AFFiNE#15946"),
           ("merged", "openclaw/openclaw#196631"), ("merged", "Nano-Collective/nanocoder#2753"),
           ("merged", "ivmartel/dwv#2370"), ("open", "moby/moby#54418"),
-          ("open", "compiler-explorer/compiler-explorer#10033")]
+          ("merged", "compiler-explorer/compiler-explorer#10033")]
 FEATURED = [("microsoft/agent-framework", 9969, "Skip Gemini settings when a client is injected"),
             ("openclaw/openclaw", 196631, "Roll byte sizes over to the next unit"),
             ("toeverything/AFFiNE", 15946, "Keep the edgeless selection after a middle-click pan"),

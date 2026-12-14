@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Mehedi Hasan · Full-Stack Software &amp; Product Engineer · Senior Software Engineer @ CloudApper AI · 5+ years · 94 open-source PRs, 48 merged, 30 projects"/>
+<img src="assets/hero.svg" width="100%" alt="Mehedi Hasan · Full-Stack Software &amp; Product Engineer · Senior Software Engineer @ CloudApper AI · 5+ years · 95 open-source PRs, 49 merged, 31 projects"/>
 
 <img src="assets/terminal.svg" width="100%" alt="Merged PRs to microsoft/agent-framework, openclaw/openclaw, ivmartel/dwv and toeverything/AFFiNE"/>
 
@@ -157,7 +157,7 @@ Adds Koka 3.2.9 with an assembly view and execution, plus its install recipe. Bo
 </details>
 
 <details>
-<summary><b>🛠️ Developer tools · orca, thinkrail, nanocoder, next.js, AFFiNE, moby, compiler-explorer, claude-buddy, Crow</b></summary>
+<summary><b>🛠️ Developer tools · orca, thinkrail, nanocoder, next.js, AFFiNE, moby, compiler-explorer, kanata, linguist, claude-buddy, Crow</b></summary>
 <br/>
 
 | Project | What I fixed | PR |
@@ -184,13 +184,15 @@ Adds Koka 3.2.9 with an assembly view and execution, plus its install recipe. Bo
 |  | **Import:** the mind map importer now accepts `.xmind` files, both XMind 2020+ and XMind 8. | [![#15945](https://img.shields.io/github/pulls/detail/state/toeverything/AFFiNE/15945?label=%2315945&style=flat-square)](https://github.com/toeverything/AFFiNE/pull/15945) |
 | [**compiler-explorer/compiler-explorer**](https://github.com/compiler-explorer/compiler-explorer) <br/> ![stars](https://img.shields.io/github/stars/compiler-explorer/compiler-explorer?style=flat-square&label=%E2%98%85) <br/> `TypeScript` `Koka` `C` | **Language:** adds Koka 3.2.9 with an assembly view and execution. The assembly comes from gcc's saved temps, with debug line info dropped. | [![#10033](https://img.shields.io/github/pulls/detail/state/compiler-explorer/compiler-explorer/10033?label=%2310033&style=flat-square)](https://github.com/compiler-explorer/compiler-explorer/pull/10033) |
 |  | **Infra:** the install recipe for Koka 3.2.9, companion to the language PR. | [![#2796](https://img.shields.io/github/pulls/detail/state/compiler-explorer/infra/2796?label=%232796&style=flat-square)](https://github.com/compiler-explorer/infra/pull/2796) |
+| [**jtroo/kanata**](https://github.com/jtroo/kanata) <br/> ![stars](https://img.shields.io/github/stars/jtroo/kanata?style=flat-square&label=%E2%98%85) <br/> `Rust` `keyberon` | **Roll action:** new `(roll $tag $action)` keeps a released key's output and layer held while another `roll` key with the same tag is down. | [![#2268](https://img.shields.io/github/pulls/detail/state/jtroo/kanata/2268?label=%232268&style=flat-square)](https://github.com/jtroo/kanata/pull/2268) |
+| [**github-linguist/linguist**](https://github.com/github-linguist/linguist) <br/> ![stars](https://img.shields.io/github/stars/github-linguist/linguist?style=flat-square&label=%E2%98%85) <br/> `Ruby` `YAML` | **Magma:** `.m` files in the Magma algebra language were detected as Objective-C. A new language entry and heuristic now detect them. | [![#8412](https://img.shields.io/github/pulls/detail/state/github-linguist/linguist/8412?label=%238412&style=flat-square)](https://github.com/github-linguist/linguist/pull/8412) |
 | [**handsome-rich/claude-buddy**](https://github.com/handsome-rich/claude-buddy) <br/> `JavaScript` `Electron` `PowerShell` | 10 PRs for a Claude Code desktop companion. A floating pet with status badges, tool-permission allow/deny, Windows autostart and a packaged-exe fix. | [#3–#13](https://github.com/handsome-rich/claude-buddy/pulls?q=is%3Apr+author%3AMahdi-Hasan) |
 | [**Pienteger/Crow**](https://github.com/Pienteger/Crow) <br/> `C#` `.NET` `PowerShell` | 4 PRs for a build-cleanup CLI. `--ig` now protects removal targets, paths with spaces work, test teardown no longer fails, and a one-line installer. | [✅ #2–#5 merged](https://github.com/Pienteger/Crow/pulls?q=is%3Apr+author%3AMahdi-Hasan) |
 
 </details>
 
 <details>
-<summary><b>🕌 Community & Islamic tech · quran.com, QUL, hadith-api, DeenTime, Ansari, Mihrab</b></summary>
+<summary><b>🕌 Community & Islamic tech · quran.com, QUL, hadith-api, mrt-buddy, DeenTime, Ansari, Mihrab</b></summary>
 <br/>
 
 | Project | What I fixed | PR |
@@ -199,6 +201,7 @@ Adds Koka 3.2.9 with an assembly view and execution, plus its install recipe. Bo
 | | **Dates:** across a DST change, relative dates showed `4.042 days ago`. The day count is now rounded, and the caller's `Date` objects are no longer changed. | [![#3368](https://img.shields.io/github/pulls/detail/state/quran/quran.com-frontend-next/3368?label=%233368&style=flat-square)](https://github.com/quran/quran.com-frontend-next/pull/3368) |
 | | **Locale:** a number-format call with custom options switched the cached locale, so English pages could show Arabic digits. The cache is now keyed by locale. | [![#3369](https://img.shields.io/github/pulls/detail/state/quran/quran.com-frontend-next/3369?label=%233369&style=flat-square)](https://github.com/quran/quran.com-frontend-next/pull/3369) |
 | | **Reflections:** a plain URL near an `<a>` tag, or a repeat of a linked URL, stayed plain text. Each match is now checked at its own position. | [![#3370](https://img.shields.io/github/pulls/detail/state/quran/quran.com-frontend-next/3370?label=%233370&style=flat-square)](https://github.com/quran/quran.com-frontend-next/pull/3370) |
+| [**aniruddha-adhikary/mrt-buddy**](https://github.com/aniruddha-adhikary/mrt-buddy) <br/> ![stars](https://img.shields.io/github/stars/aniruddha-adhikary/mrt-buddy?style=flat-square&label=%E2%98%85) <br/> `Kotlin` `Compose Multiplatform` `NFC` | **Hatirjheel bus:** three stops showed as unknown, and codes shared with the metro showed metro station names. Codes are now resolved by the card's transaction header. | [![#155](https://img.shields.io/github/pulls/detail/state/aniruddha-adhikary/mrt-buddy/155?label=%23155&style=flat-square)](https://github.com/aniruddha-adhikary/mrt-buddy/pull/155) |
 | [**DeenTime**](https://github.com/Aaqibhafeezkhan/DeenTime) <br/> `JavaScript` `adhan-js` | The prayer-time engine gave `NaN` or times hours off. I restored the solar math and checked it against `adhan-js`. | [![#69](https://img.shields.io/github/pulls/detail/state/Aaqibhafeezkhan/DeenTime/69?label=%2369&style=flat-square)](https://github.com/Aaqibhafeezkhan/DeenTime/pull/69) |
 | | Fixed three tests that failed on `main`. | [![#70](https://img.shields.io/github/pulls/detail/state/Aaqibhafeezkhan/DeenTime/70?label=%2370&style=flat-square)](https://github.com/Aaqibhafeezkhan/DeenTime/pull/70) |
 |  | **a11y:** calendar month buttons now hide decorative icons, name the grid they control and announce the new month. | [![#72](https://img.shields.io/github/pulls/detail/state/Aaqibhafeezkhan/DeenTime/72?label=%2372&style=flat-square)](https://github.com/Aaqibhafeezkhan/DeenTime/pull/72) |
@@ -223,7 +226,7 @@ I'm a **full-stack software & product engineer**. I start from the business prob
 
 - 🎯 **How I work:** find where the workflow hurts, pick the simplest tech, measure the result.
 - 🏗️ **Full stack:** 5+ years of **C# / .NET** and **Python**, with **React**, **Angular** and **Vue** front ends.
-- 🌍 **Open source:** 94 PRs, including Microsoft, JetBrains, Vercel and healthcare AI (MONAI, OHIF, OpenEMR, dwv, PyHealth).
+- 🌍 **Open source:** 95 PRs, including Microsoft, JetBrains, Vercel and healthcare AI (MONAI, OHIF, OpenEMR, dwv, PyHealth).
 - 🧭 **Product:** certified **AI-native Product Manager** (Pendo). I work AI-native with **Claude Code**.
 - 🎓 **Teaching:** mentor for the World Bank-backed **Edge Program**. Also lead small teams and mentor juniors.
 
