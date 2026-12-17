@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Mehedi Hasan · Full-Stack Software &amp; Product Engineer · Senior Software Engineer @ CloudApper AI · 5+ years · 95 open-source PRs, 49 merged, 31 projects"/>
+<img src="assets/hero.svg" width="100%" alt="Mehedi Hasan · Full-Stack Software &amp; Product Engineer · Senior Software Engineer @ CloudApper AI · 5+ years · 95 open-source PRs, 50 merged, 31 projects"/>
 
 <img src="assets/terminal.svg" width="100%" alt="Merged PRs to microsoft/agent-framework, openclaw/openclaw, ivmartel/dwv and toeverything/AFFiNE"/>
 
